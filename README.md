@@ -689,6 +689,27 @@ div {
   - center
   - stretch
 
+- _늘이기·줄이기·기본 크기 (W11에서 연습)_
+  - `flex-grow`: 남는 공간을 나눠 가지는 비율 (기본값 `0` = 안 늘어남)
+  - `flex-shrink`: 공간이 모자랄 때 줄어드는 비율 (기본값 `1` = 줄어듦)
+  - `flex-basis`: 늘이기·줄이기 전의 기본 크기 (기본값 `auto`)
+  - 줄여 쓰기 `flex: grow shrink basis`
+
+```css
+/* 고정(Fixed): 늘지도 줄지도 않고 20px */
+.icon {
+  flex: 0 0 20px;
+}
+```
+
+- 피그마 말과 비교
+  - Hug(내용만큼): 기본값 그대로
+  - Fill(남는 공간 채우기): `flex: 1`
+  - Fixed(고정): `flex: 0 0 크기`
+- flex 자식은 `min-width: auto`라서 **내용보다 작게 줄어들지 않을 수 있음** → 줄이고 싶으면 `min-width: 0`
+
+- _gap_: flex(·grid) 자식 사이 간격. `display: block`에서는 동작하지 않음
+
 ## 08-5. 웹 요소 위치 지정 position
 
 - 요소를 원하는 위치에 배치하는 속성
@@ -740,13 +761,117 @@ div {
 
 - `.header`와 `.depth2-wrap` 사이의 상자(`.inner`, `.nav`, `li` 등)에 relative를 주면 기준이 바뀌니 주의!
 
+### fixed와 마진 상쇄 (W12에서 연습)
+
+- `fixed` 요소는 자리를 차지하지 않아서 첫 화면 내용이 가려짐 → 본문에 위 여백을 줌
+- **마진 상쇄**: 위아래 바깥 여백이 맞닿으면 더해지지 않고 **큰 값 하나만** 남음
+  - 부모 `margin-top: 90px` + 첫 자식 `margin-top: 162px` → 252px가 아니라 **162px**
+  - 부모에 안쪽 여백(padding)이나 테두리(border)가 있으면 상쇄되지 않음
+
+### 가운데 배치 (absolute)
+
+```css
+.page-btn {
+  position: absolute;
+  left: 50%; /* 기준 상자 가운데에 왼쪽 끝을 둠 */
+  transform: translateX(-50%); /* 자기 너비 절반만큼 되돌림 */
+}
+```
+
 # 09. 이미지, 그라데이션, 배경
+
+## 09-1. 이미지 맞추기 object-fit
+
+- 사진 칸의 크기에 그림을 어떻게 맞출지 정함
+  - `cover`: 비율을 지키면서 칸을 꽉 채움 (넘치는 부분은 잘림)
+  - `contain`: 비율을 지키면서 칸 안에 다 보이게 (빈 곳이 생길 수 있음)
+  - `fill`: 비율 무시하고 늘려서 채움 (기본값)
+- 칸 크기(`width`, `height`)를 줘야 효과가 있음
+
+```css
+.banner-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+```
+
+## 09-2. 배경 background
+
+- `background-color`: 배경색
+- `background-image`: 배경 그림 `url("경로")` 또는 그라데이션
+- `background-repeat`: 반복 여부 (`no-repeat`)
+- `background-position`: 위치 (`center`, `0 0`, `calc(50% + 290px) 0`)
+- `background-size`: 크기 (`auto`, `cover`, `contain`)
+- 줄여 쓰기: `background: 그림 반복 위치 / 크기, 다음 층`
+  - `/` 뒤는 **크기(background-size)** 예요. 예: `center / auto`
+  - 쉼표(`,`)로 **여러 층**을 쌓을 수 있음. **먼저 쓴 층이 위**에 보임
+
+```css
+/* AI 영역: 위층 = 그림, 아래층 = 그라데이션 */
+.ai-digest {
+  background:
+    url("../assets/images/bg_ai_digest.png") no-repeat calc(50% + 290px) 0,
+    linear-gradient(180deg, #e9f0fe 0%, rgba(242, 246, 255, 0.6) 123.06%);
+}
+```
+
+## 09-3. 선형 그라데이션 linear-gradient
+
+- `linear-gradient(방향, 색 위치, 색 위치, ...)`
+  - 방향: `180deg` = 위에서 아래로 (`to bottom`과 같음)
+  - 색 멈춤점: 색 뒤의 `%`가 그 색이 놓이는 위치. 0% 밖(-3.3%)이나 100% 밖(123.06%)도 쓸 수 있음
+- 투명에서 진한 색으로 가게 하면 **사진 위 글자를 읽기 쉽게** 만들 수 있음 (여행 코스 카드)
+
+```css
+.tit {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0) -3.3%,
+    rgba(226, 84, 172, 0.85) 55.48%,
+    rgba(226, 84, 172, 1) 100%
+  );
+}
+```
 
 # 10. CSS 고급 선택자
 
+## 10-1. 조합 선택자
+
+| 선택자 | 뜻 | 예시 |
+| --- | --- | --- |
+| `A B` (띄어 쓰기) | A **안에 있는** 모든 B (자손) | `.sw-promo-banner .cont` |
+| `A > B` | A **바로 아래** 자식 B만 | `.depth1-wrap > li > a` |
+| `A + B` | A **바로 다음** 형제 B | — |
+| `.a.b` (붙여 쓰기) | 클래스 a와 b를 **둘 다 가진** 요소 | `.banner-img.right` |
+
+- 같은 클래스 이름(`.cont`)이 여러 영역에 있으면 **영역 이름을 앞에 붙여** 범위를 좁힘
+- 띄어 쓰기와 붙여 쓰기는 뜻이 완전히 다름: `.banner-img .right`(안에 있는 .right) ≠ `.banner-img.right`(둘 다 가진 요소)
+
+## 10-2. 가상 클래스 (상태)
+
+- `:hover`: 마우스를 올렸을 때
+- `:focus-visible`: 키보드(Tab)로 선택했을 때만 테두리 표시
+- 부모에 `:hover`를 걸고 자식을 바꿀 수도 있음
+
+```css
+.sw-quick .swiper-slide a:hover .icon {
+  /* 링크에 마우스를 올리면 안의 아이콘이 바뀜 */
+}
+```
+
+## 10-3. 가상 요소
+
+- `::before`, `::after`: 요소 안의 맨 앞·맨 뒤에 HTML 없이 꾸밈용 상자를 만듦 (`content: ""` 필요)
+- reset에서 `*, *::before, *::after { box-sizing: border-box; }`로 함께 지정
+
 # 11. 트랜지션, 애니메이션
 
+- (아직 안 배움 — W16에서 배워요)
+
 # 12. 반응형, 미디어 쿼리
+
+- (아직 안 배움 — W14·W15에서 배워요)
 
 # 부록 A. CSS 변수 (교재 범위 밖)
 

@@ -21,7 +21,7 @@
 | 빠른 메뉴 | [`quick-menu.md`](quick-menu.md) | ✅ 2026-11-24 측정 | 4단계 |
 | AI 기사 요약 · 사용자 후기 | [`ai-digest.md`](ai-digest.md) | ✅ 2026-11-24 측정 | 4단계 |
 | 홍보 배너 1 · 2 | [`promo-banner.md`](promo-banner.md) | ✅ 배너 1: 2026-11-30 측정 · 배너 2 측정 전 | 4단계 (데이터: `data/promo-banner.json`) |
-| 여행 코스 추천 | `course.md` | ⬜ 측정 전 | 4단계 |
+| 여행 코스 추천 | [`course.md`](course.md) | ✅ 2026-12-01 측정 | 4단계 |
 | 색다른 주제 | `theme.md` | ⬜ 측정 전 | 4단계 |
 | 축제 · 공연 · 행사 | `festival.md` | ⬜ 측정 전 | 4단계 |
 | 이벤트 | `event.md` | ⬜ 측정 전 | 4단계 |

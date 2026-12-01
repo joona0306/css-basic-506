@@ -125,8 +125,10 @@
 - [x] 홍보 배너 1: 원본 측정 (`docs/reference/promo-banner.md`) + HTML 원본 구조로 작성 — Claude 작성
 - [x] 홍보 배너 1에 클래스 이름 붙이기 (Swiper 구조 포함) — 학생이 Swiper 직접 연결(`js/swPromoBanner.js`)
 - [x] 홍보 배너 1 상자·그림 배치·배경색 (absolute · % 너비 · object-fit)
-- [x] 홍보 배너 1 글자 (제목·설명·슬라이드별 색) — 보완: `index.html:816` 색에 `#` 빠짐, 자간 토큰으로
-- [ ] 홍보 배너 1 페이지 표시·일시정지
+- [x] 홍보 배너 1 글자 (제목·설명·슬라이드별 색) — 보완 완료(색 `#`, 자간 토큰)
+- [x] 홍보 배너 1 페이지 표시·일시정지 (+ 학생이 JS로 정지·재생 버튼 구현) — 숫자 칸 gap 보완 완료
+- [x] 여행 코스 추천: 원본 측정 (`docs/reference/course.md`) + HTML 원본 구조로 작성 — Claude 작성
+- [ ] 여행 코스 추천에 클래스 이름 붙이기 (Swiper 구조 포함)
 - [ ] `flex-wrap`과 `gap`으로 줄바꿈과 간격 맞추기
 - [x] AI 카드 이름표·제목 줄·동그란 사진 (아이콘 `flex: 0 0 16px`, 새 토큰 `--color-primary-50`)
 - [x] 제목이 길면 말줄임표(…)로 자르기 (AI 카드 제목 2줄 `-webkit-line-clamp`)

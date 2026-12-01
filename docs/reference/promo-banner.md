@@ -98,6 +98,7 @@ div.promo_banner_full                 ← 영역 전체
 |  | 안쪽 여백 | 좌우 8px | 🟡 |
 |  | 배경 | `rgba(0, 0, 0, .5)` | 🟡 |
 |  | 글자 | 12px · 굵기 700 · 색 #D6D6E2 (원본 `--global-gray-30`), gap 3px | 🟡🟢 |
+|  | display · position | **flex** · static (2026-12-01 측정, 1920px: 너비 39.3px) | 🟢 |
 | 지금 번호 `-current` | 색 | #fff | 🟢 |
 | 일시정지 `.rolling` | 높이 · 배경 | 24px · `rgba(0, 0, 0, .5)` | 🟡 |
 |  | 안쪽 여백 · 배치 | 좌우 8px · flex | 🟡 |
