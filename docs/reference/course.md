@@ -124,6 +124,10 @@ div.healing_travel.card               ← 영역 전체 (최대 1280, 가운데)
 - 카드에 마우스를 올리면 모서리가 둥글게 바뀌는 transition(`.3s`)이 있어요(카드형에선 처음부터 16px).
 - 좋아요 버튼: 누르면 채워지는 동작은 JS 단계에서 확인.
 - Swiper 옵션으로 보이는 것: 3D 카드 효과, loop, 점 페이지 표시(bullets), 이전·다음 버튼.
+- 원본 Swiper 옵션 (2026-12-02 측정, `swiper.params`, **Swiper 8.4.7**): `slidesPerView: "auto"`, `effect: "cards"`, `centeredSlides: true`, `loop: true`, `loopedSlides: 6`, `speed: 300`, 자동 재생 없음, `cardsEffect: { slideShadows: false, rotate: false, perSlideOffset: 50.6 }`, 점 `bullets`(클릭 안 됨)
+  - Swiper 8은 loop 때 슬라이드를 **자동 복제**해요 → 실제 6장 + 복제 12장 = 18장. 점은 6개.
+  - 우리 Swiper 14는 자동 복제를 하지 않아요(`loopedSlides` 옵션도 없음). 6장 + loop면 경고가 나고 넘김이 멈춰요(라이브 서버 실험).
+  - `slidesPerView`가 기본값(1)이면 Swiper가 슬라이드에 `style="width: 화면 폭"`을 넣어서 CSS의 `width: 410px`이 덮여요. `"auto"`일 때 CSS 너비가 쓰여요.
 
 ## 이 영역에서 배우는 CSS
 

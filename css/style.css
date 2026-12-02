@@ -325,7 +325,7 @@ button:focus-visible {
   padding-bottom: 72px;
 }
 .main-quick-nav h3 {
-  font-size: 26px;
+  font-size: var(--fs-section);
   letter-spacing: var(--ls-base);
   line-height: var(--lh-title);
 }
@@ -391,7 +391,7 @@ button:focus-visible {
   margin: 0 auto;
 }
 .ai-digest h3 {
-  font-size: 26px;
+  font-size: var(--fs-section);
   letter-spacing: var(--ls-base);
   line-height: var(--lh-title);
 }
@@ -634,7 +634,6 @@ button:focus-visible {
   letter-spacing: var(--ls-base);
   line-height: var(--lh-tight);
 }
-
 .sw-promo-banner .page-btn {
   position: absolute;
   left: 50%;
@@ -695,10 +694,104 @@ button:focus-visible {
 .sw-promo-banner .page-btn .rolling .icon-pg-play .stop {
   /* display: none; */
 }
-
 .sw-promo-banner .page-btn .rolling .icon-pg-play .play {
   display: none;
 }
+
+.healing-travel {
+  position: relative;
+  width: 100%;
+  max-width: var(--layout-max);
+  margin: 0 auto;
+  padding: 72px 0 0;
+}
+.healing-travel h3 {
+  font-size: var(--fs-section);
+  line-height: var(--lh-title);
+  letter-spacing: var(--ls-base);
+  padding-bottom: var(--space-8);
+}
+.healing-travel h3 strong {
+  font-weight: var(--fw-extrabold);
+}
+.healing-travel .container {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  overflow: hidden;
+}
+.sw-healing-travel {
+}
+.sw-healing-travel .swiper-slide {
+  position: relative;
+  width: 410px;
+  height: 547px;
+}
+.sw-healing-travel .swiper-slide .icon-pg-heart-lg {
+  position: absolute;
+  right: var(--space-3);
+  top: var(--space-3);
+  width: 24px;
+  height: 24px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.sw-healing-travel .swiper-slide .icon-pg-heart-lg svg {
+  width: 100%;
+  height: 100%;
+}
+.sw-healing-travel .swiper-slide .icon-pg-heart-lg svg path {
+  stroke-width: 1.8px;
+}
+.sw-healing-travel .swiper-slide a {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+  text-align: left;
+}
+.sw-healing-travel .swiper-slide a .healing-img {
+  display: block;
+  height: 100%;
+}
+.sw-healing-travel .swiper-slide a .healing-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sw-healing-travel .swiper-slide a .tit {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 174px;
+  /* 카드마다 색이 달라요: HTML의 style="--base-rgb: R, G, B" 값을 가져와 투명도만 바꿔 써요 (원본 작성값) */
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0) -3.3%,
+    rgba(var(--base-rgb), 0.225) 17.82%,
+    rgba(var(--base-rgb), 0.85) 55.48%,
+    rgba(var(--base-rgb), 1) 100%
+  );
+}
+.sw-healing-travel .swiper-slide a .tit strong {
+  position: absolute;
+  left: var(--space-8);
+  right: var(--space-8);
+  bottom: 25px;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  line-height: 28px;
+  letter-spacing: var(--ls-base);
+  color: var(--color-white);
+}
+.sw-healing-travel .page-btn {
+}
+
 /* main styling end */
 
 /* footer styling start */
