@@ -107,7 +107,11 @@ div.trend_travel.list                 ← 영역 전체 (화면 전체 너비, �
 
 ## 움직임 (JavaScript 단계에서 사용)
 
-- 원본 Swiper 옵션 (2026-12-03 측정, `swiper.params`): `slidesPerView: "auto"`, `spaceBetween: 24`, `centeredSlides: true`, `loop: true`, `speed: 300`, 자동 재생 없음, 페이지 표시 `progressbar` + 숫자(1 / 16)는 원본이 직접 만든 칸
+- 원본 Swiper 옵션 (2026-12-03 측정, `swiper.params`): `slidesPerView: "auto"`, `spaceBetween: 24`, `centeredSlides: true`, `loop: true`, `speed: 300`, 자동 재생 없음
+- 페이지 표시 두 가지를 **나눠서** 만들어요 (2026-12-03 원본 `home_pc.js` 확인)
+  - 진행 막대: Swiper `pagination: { el: .pagination-progressbar, type: "progressbar" }`
+  - 숫자: Swiper 옵션이 아니에요. `on: { init, slideChange }` 때 원본 함수(`trenddateFraction`)가 `.pagination-fraction`에 `<strong>지금</strong> / <span>전체</span>`를 넣어요. 지금 = `realIndex + 1`. 원본 HTML의 숫자 칸은 처음엔 비어 있어요.
+  - Swiper 공식 `pagination.type`은 `bullets`·`fraction`·`progressbar`·`custom` 중 **하나만** 고를 수 있어서, 원본은 이렇게 나눠 만들었어요.
 - 카드에 마우스를 올리면 사진이 `scale(1.08)`로 커지고(`.8s`), 제목에 밑줄(두께 1px, 간격 4px)이 생겨요.
 - 원본 카드는 16장 → Swiper 14 loop에 충분해요(복사 필요 없음).
 

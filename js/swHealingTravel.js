@@ -13,6 +13,6 @@ const swHealingTravel = new Swiper(".sw-healing-travel", {
     prevEl: ".sw-healing-travel .swiper-button-prev",
   },
   pagination: {
-    el: ".swiper-pagination",
+    el: ".sw-healing-travel .swiper-pagination",
   },
 });

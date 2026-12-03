@@ -99,8 +99,8 @@ div.healing_travel.card               ← 영역 전체 (최대 1280, 가운데)
 | --- | --- | --- | --- |
 | `.page_btn` | 배치 | `inline-flex`, 세로 가운데, relative | 🟡🟢 |
 |  | 크기 · 여백 | 높이 36px, 좌우 안쪽 88px, 위 바깥 24px → 272 × 36 | 🟡🟢 |
-| 이전 `.swiper-button-prev` | 위치 | absolute, 왼쪽 0 · 위 0 | 🟡🟢 |
-| 다음 `.swiper-button-next` | 위치 | absolute, 오른쪽 0 · 위 0 | 🟢 |
+| 이전 `.swiper-button-prev` | 위치 | absolute, 왼쪽 0 · **아래 4px** (`bottom: .4rem`, `top: auto`) → 결과: 묶음 위쪽과 딱 맞음(위 0) | 🟡🟢 (2026-12-03 다시 측정) |
+| 다음 `.swiper-button-next` | 위치 | absolute, 오른쪽 0 · **아래 4px** (`top: auto`) → 결과: 위 0 | 🟡🟢 (2026-12-03 다시 측정) |
 | 버튼 `button` | 모양 | 32 × 32, 원형(`100%`), 배경 #fff, 테두리 1px `#949499` | 🟢 (AI 영역 버튼과 같음) |
 | 아이콘 | 크기 · 선 | 16 × 16, 선 `#3D3D43` 2.5px | 🟢 |
 | 점 묶음 `.swiper-pagination` | 배치 | flex, gap 8px, static | 🟡🟢 |
