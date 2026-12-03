@@ -58,6 +58,12 @@ button:focus-visible {
   width: 100%;
 }
 
+/* Swiper navigation button svg 컬러 초기화 */
+.swiper-button-prev svg,
+.swiper-button-next svg {
+  fill: none;
+}
+
 /* header styling start */
 .header {
   position: fixed;
@@ -788,8 +794,95 @@ button:focus-visible {
   line-height: 28px;
   letter-spacing: var(--ls-base);
   color: var(--color-white);
+  max-height: 56px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .sw-healing-travel .page-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 88px;
+  margin-top: 24px;
+}
+.sw-healing-travel .page-btn button {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sw-healing-travel .page-btn .swiper-button-prev {
+  position: absolute;
+  left: 0;
+  top: auto;
+  margin: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-white);
+  border: 1px solid #949499;
+}
+.sw-healing-travel .page-btn .swiper-button-next {
+  position: absolute;
+  right: 0;
+  top: auto;
+  margin: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-white);
+  border: 1px solid #949499;
+}
+.sw-healing-travel .page-btn .swiper-button-prev .lt {
+  transform: rotate(90deg);
+}
+.sw-healing-travel .page-btn .swiper-button-next .rt {
+  transform: rotate(-90deg);
+}
+.sw-healing-travel .page-btn .swiper-button-prev span,
+.sw-healing-travel .page-btn .swiper-button-next span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+.sw-healing-travel .page-btn .swiper-button-prev span svg,
+.sw-healing-travel .page-btn .swiper-button-next span svg {
+  width: 100%;
+  height: 100%;
+}
+.sw-healing-travel .page-btn .swiper-button-prev span svg path,
+.sw-healing-travel .page-btn .swiper-button-next span svg path {
+  stroke: #3d3d43;
+  stroke-width: var(--stroke-slide-nav);
+}
+.sw-healing-travel .page-btn .swiper-pagination {
+  position: static;
+  display: flex;
+  gap: var(--space-2);
+}
+.sw-healing-travel .page-btn .swiper-pagination .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: #8e8e8e;
+  opacity: 1;
+  margin: 0;
+}
+.sw-healing-travel
+  .page-btn
+  .swiper-pagination
+  .swiper-pagination-bullet-active {
+  width: 16px;
+  height: 8px;
+  border-radius: 50px;
+  background-color: #3d3d43;
 }
 
 /* main styling end */

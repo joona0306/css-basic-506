@@ -71,9 +71,9 @@
       },
       {
         "area": "색다른 주제",
-        "layout": "확인 전 (원본 .trend_travel.list)",
-        "moving": "Swiper",
-        "status": "안 함",
+        "layout": "화면 전체 배경(위 435 그라데이션)+제목 · 아치 카드 302×410 ×16 · 1280 상자 숫자·진행 막대+버튼",
+        "moving": "Swiper slidesPerView auto·gap 24·centered·loop·progressbar",
+        "status": "덜 됨",
         "gaps": []
       },
       {
@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-7"
+    "mission": "S-9"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -435,13 +435,14 @@
             "좋아요: absolute 위 12 오른쪽 12, 24×24, z-index 5 (🟢)",
             "좋아요 svg 선 두께 1.8px (원본 CSS가 svg 속성 1.6을 덮어씀) (🟢)"
           ],
-          "status": "doing",
+          "status": "done",
           "optional": true,
-          "done_at": null,
+          "done_at": "2026-12-03",
           "hints": 0,
-          "attempts": 0,
+          "attempts": 2,
           "answer_seen": true,
           "feedback": [
+            "시도 2 (2026-12-03, 라이브 서버): 카드 제목 346×56, 왼·오 32, 아래 25, 2줄 말줄임(clamp 2, max-height 56), keep-all 상속, -0.4px → 원본과 같음, 통과. 굵기 600(원본 700)은 학생이 인지 — 글꼴 연결 정리 때(보류)",
             "진행 중 (2026-12-02 끝): tit 배치 통과, 하트 선 1.8px 통과. 남은 것: 카드 제목 굵기 500→700, 2줄 말줄임",
             "2026-12-02 학생 요청으로 Claude가 작성: .tit 그라데이션(css/style.css, 원본 작성값) + 카드 12장 .tit에 style=\"--base-rgb\" → 라이브 서버 Computed가 원본과 같음. 남은 학생 몫: 카드 제목 굵기 700(지금 500)·2줄 말줄임, 하트 선 1.8px"
           ]
@@ -455,9 +456,30 @@
             "이전 absolute 왼쪽 0 위 0 / 다음 오른쪽 0 위 0, 버튼 모양은 AI 영역과 같음 (🟢)",
             "점 묶음 flex gap 8 static, 지금 점 16×8 #3D3D43 / 나머지 8×8 #8E8E8E, 모서리 50px (🟢)"
           ],
-          "status": "todo",
+          "status": "done",
           "optional": true,
-          "done_at": null,
+          "done_at": "2026-12-03",
+          "hints": 2,
+          "attempts": 3,
+          "answer_seen": false,
+          "feedback": [
+            "시도 1 (2026-12-03): 값은 맞음. Swiper CSS가 넣는 버튼 margin-top -22px · 점 margin 0 4px 때문에 원본과 다름",
+            "시도 2 (2026-12-03): Swiper svg fill: currentColor로 모든 이전·다음 아이콘 안이 채워짐 → 공통 규칙 fill: none",
+            "시도 3 (2026-12-03): 통과. 버튼·점 margin 0, 점 간격 8, 아이콘 채움 없음, 영역 높이 744.8 원본과 같음. 보완: 버튼 top: auto → 2px 내려감(원본 top 0)"
+          ]
+        },
+        {
+          "id": "S-9",
+          "title": "색다른 주제 클래스 이름 붙이기",
+          "area": "색다른 주제",
+          "criteria": [
+            "영역·배경·제목·Swiper 구조(swiper > swiper-wrapper > swiper-slide ×16)·카드 안(사진 칸·글자 칸)·버튼 묶음·이전/다음·숫자 칸·진행 막대에 kebab-case 이름",
+            "Swiper 클래스(swiper, swiper-wrapper, swiper-slide, swiper-button-prev/next)는 Swiper 이름 그대로",
+            "이전·다음 버튼 안쪽(button·span)은 여행 코스와 같은 이름을 다시 씀",
+            "기준: docs/reference/theme.md (2026-12-03 원본 측정)"
+          ],
+          "status": "doing",
+          "optional": true,
           "hints": 0,
           "attempts": 0,
           "answer_seen": false,
