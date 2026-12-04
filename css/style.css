@@ -1038,6 +1038,7 @@ button:focus-visible {
   font-size: 15px;
   font-weight: var(--fw-semibold);
   line-height: 29px;
+  letter-spacing: var(--ls-base);
   text-align: center;
   color: #8e8e8e;
 }

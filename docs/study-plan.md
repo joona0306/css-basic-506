@@ -136,7 +136,8 @@
 - [x] 색다른 주제에 클래스 이름 붙이기 (Swiper 구조 포함) — 학생 요청으로 Claude 작성
 - [x] 색다른 주제 영역·배경·제목
 - [x] 색다른 주제 아치 카드 (사진·흰 글자 칸·그림자) — filter: drop-shadow, flex 자식 너비 100%
-- [ ] 색다른 주제 이전·다음 버튼·숫자·진행 막대
+- [x] 색다른 주제 이전·다음 버튼·숫자·진행 막대 — Swiper 버튼 left·top·margin·크기 덮어쓰기 (학생 요청으로 정답 봄) · ⏸️ 숫자 칸 굵기 700은 글꼴 정리 때
+- [ ] 축제·공연·행사: 원본 측정 (`docs/reference/festival.md`) + HTML 원본 구조로 작성 — Claude 작성
 - [ ] `flex-wrap`과 `gap`으로 줄바꿈과 간격 맞추기
 - [x] AI 카드 이름표·제목 줄·동그란 사진 (아이콘 `flex: 0 0 16px`, 새 토큰 `--color-primary-50`)
 - [x] 제목이 길면 말줄임표(…)로 자르기 (AI 카드 제목 2줄 `-webkit-line-clamp`)

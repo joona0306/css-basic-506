@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-12"
+    "mission": "S-13"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -544,12 +544,13 @@
             "진행 막대: 120×6, #EAEAEA, 모서리 50px, relative, overflow hidden (Swiper absolute·4px 덮어쓰기), 채움 #474747 모서리 100px",
             "영역 높이 605 (원본 1920 측정)"
           ],
-          "status": "doing",
+          "status": "done",
+          "done_at": "2026-12-04",
           "optional": true,
           "hints": 0,
           "attempts": 1,
           "answer_seen": true,
-          "feedback": ["1차: Swiper 버튼 left·top·margin·44px 덮어쓰기 누락, 배경 #fff, svg 14, 굵기 700, 숫자 칸 자간 normal — 학생 요청으로 정답 공개"]
+          "feedback": ["1차: Swiper 버튼 left·top·margin·44px 덮어쓰기 누락, 배경 #fff, svg 14, 굵기 700, 숫자 칸 자간 normal — 학생 요청으로 정답 공개", "2차: 원본과 나란히 측정 — 버튼·아이콘·막대 위치 일치, 숫자 칸 폭 53 (원본 54.3, 굵기·자간 차이는 글꼴 정리 때)"]
         }
       ]
     },
