@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-13"
+    "mission": "S-14"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -550,7 +550,46 @@
           "hints": 0,
           "attempts": 1,
           "answer_seen": true,
-          "feedback": ["1차: Swiper 버튼 left·top·margin·44px 덮어쓰기 누락, 배경 #fff, svg 14, 굵기 700, 숫자 칸 자간 normal — 학생 요청으로 정답 공개", "2차: 원본과 나란히 측정 — 버튼·아이콘·막대 위치 일치, 숫자 칸 폭 53 (원본 54.3, 굵기·자간 차이는 글꼴 정리 때)"]
+          "feedback": [
+            "1차: Swiper 버튼 left·top·margin·44px 덮어쓰기 누락, 배경 #fff, svg 14, 굵기 700, 숫자 칸 자간 normal — 학생 요청으로 정답 공개",
+            "2차: 원본과 나란히 측정 — 버튼·아이콘·막대 위치 일치, 숫자 칸 폭 53 (원본 54.3, 굵기·자간 차이는 글꼴 정리 때)"
+          ]
+        },
+        {
+          "id": "S-13",
+          "title": "축제·공연·행사 클래스 이름 붙이기",
+          "area": "축제·공연·행사",
+          "criteria": [
+            "케밥 케이스, 원본 구조 이름 참고 (docs/reference/festival.md)",
+            "Swiper 구조 클래스: swiper > swiper-wrapper > swiper-slide (12장), swiper-button-prev/next, 진행 막대 swiper-pagination",
+            "색다른 주제와 같은 모양(버튼·숫자·막대)은 같은 클래스 이름 다시 쓰기"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": true,
+          "feedback": [
+            "학생 요청으로 Claude 작성: ongoing-event, more-view, icon-pg-chevron-md rt, sw-ongoing-event, event-img, date, 버튼·숫자·막대는 색다른 주제 이름 그대로"
+          ],
+          "done_at": "2026-12-04"
+        },
+        {
+          "id": "S-14",
+          "title": "축제·공연·행사 영역·제목·더보기",
+          "area": "축제·공연·행사",
+          "criteria": [
+            ".ongoing-event: 최대 1280 가운데, relative, 위 바깥 72 · 위 안쪽 72, 위 테두리 1px #E9E9F4",
+            "h3: 26px·400·130%·-0.02em·#29292C, 아래 안쪽 32; strong 800",
+            ".more-view: absolute 오른쪽 0 · 위 77, flex 세로 가운데 gap 4, 18px·700·줄 간격 24·#717171",
+            "더보기 아이콘: 20×20, 선 #71717C 2.3px, svg -90deg"
+          ],
+          "status": "doing",
+          "optional": true,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": false,
+          "feedback": []
         }
       ]
     },
