@@ -82,7 +82,8 @@ div.trend_travel.list                 ← 영역 전체 (화면 전체 너비, �
 | 이전 `.swiper-button-prev` | 위치 | absolute, 오른쪽 44px · 아래 4px | 🟢 (아래 4px는 🟡) |
 | 다음 `.swiper-button-next` | 위치 | absolute, 오른쪽 0 · 아래 4px | 🟢 |
 | 버튼 `button` | 모양 | 32 × 32, 원형, 배경 #fff, 테두리 1px `#949499` | 🟢 (여행 코스 버튼과 같음) |
-| 아이콘 | 크기 · 선 | 16 × 16, 선 `#3D3D43` 2.5px | 🟢 |
+| 아이콘 | 크기 · 선 | 상자 `span` 16 × 16 안에 `svg` **14 × 14** (가운데), 선 `#3D3D43` 2.5px. 회전은 `svg`에 (`lt` 90deg · `rt` -90deg) | 🟢 (2026-12-04 다시 측정) |
+| 숫자 칸 자간 | 글자 사이 | `normal` (0) — body 자간을 물려받지 않아요 | 🟢 (2026-12-04) |
 | 묶음 `.custom_pagination_progressbar` | 배치 | flex, 세로 가운데, **왼쪽 정렬**(`flex-start`), gap 12px | 🟡🟢 |
 |  | 크기 · 여백 | 높이 29px, 위 바깥 여백 29px | 🟢 |
 | 숫자 칸 `.pagination-fraction` | 모양 | flex, 배경 `#333`, 모서리 100px, 좌우 안쪽 9px | 🟢 |

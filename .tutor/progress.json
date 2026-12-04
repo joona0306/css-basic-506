@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-11"
+    "mission": "S-12"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -520,12 +520,36 @@
             ".tit: 높이 108, 배경 #fff, 아래 모서리 8, relative, overflow hidden",
             "strong: absolute 좌우 24, top 50% + translateY(-50%), 20px·600·30px·-0.02em·#3D3D43, 2줄 말줄임 max-height 60, keep-all"
           ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 2,
+          "answer_seen": false,
+          "feedback": [
+            "시도 1 (2026-12-04): 슬라이드 302×410·간격 24·아치·drop-shadow·사진 302·글자 칸 108·제목 세로 가운데 통과. 보완: a 너비 297.3(슬라이드가 flex라 줄어듦 → 너비 100%), 제목 색 #29292C → #3D3D43, max-height 60 없음. 참고: 모서리 999px(토큰)도 화면 결과는 500px와 같음(151px로 줄어듦), 줄 간격 30px는 body 1.5 상속으로 우연히 같음",
+            "시도 2 (2026-12-04): 통과. a 302(너비 100%), 제목 254×60 · #3D3D43 · max-height 60 원본과 같음"
+          ],
+          "done_at": "2026-12-04"
+        },
+        {
+          "id": "S-12",
+          "title": "색다른 주제 이전·다음 버튼·숫자·진행 막대",
+          "area": "색다른 주제",
+          "criteria": [
+            ".page-btn: relative, 너비 1280(var(--layout-max)) 가운데, 아래 안쪽 4px",
+            "이전: absolute 오른쪽 44 · 아래 4, 다음: absolute 오른쪽 0 · 아래 4, 32×32 원형 #fff 테두리 1px #949499, margin 0 (Swiper CSS 덮어쓰기)",
+            "아이콘 span 16×16 안에 svg 14×14, 선 #3D3D43 2.5px, svg에 lt 90deg / rt -90deg (2026-12-04 다시 측정)",
+            ".pagination-progress: flex, 세로 가운데, 왼쪽 정렬, gap 12, 높이 29, 위 바깥 29",
+            ".pagination-fraction: flex, 배경 #333, 모서리 100px, 좌우 9px, 15px·700·줄 간격 29px·#8E8E8E; strong #fff 오른쪽 3px; span #D6D6E2 왼쪽 3px",
+            "진행 막대: 120×6, #EAEAEA, 모서리 50px, relative, overflow hidden (Swiper absolute·4px 덮어쓰기), 채움 #474747 모서리 100px",
+            "영역 높이 605 (원본 1920 측정)"
+          ],
           "status": "doing",
           "optional": true,
           "hints": 0,
-          "attempts": 0,
-          "answer_seen": false,
-          "feedback": []
+          "attempts": 1,
+          "answer_seen": true,
+          "feedback": ["1차: Swiper 버튼 left·top·margin·44px 덮어쓰기 누락, 배경 #fff, svg 14, 굵기 700, 숫자 칸 자간 normal — 학생 요청으로 정답 공개"]
         }
       ]
     },
