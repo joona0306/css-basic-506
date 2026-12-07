@@ -1,0 +1,130 @@
+/* =========================================================
+   components.css — 여러 영역에서 똑같은 모양으로 쓰는 부품
+   - 여기에는 "생김새"만 적어요. (크기·색·글자)
+   - "어디에 놓을지"(position, right, bottom …)는 style.css의 영역 규칙에서 정해요.
+   - 파일 순서: reset → swiper → tokens → components → style
+     (Swiper 기본값보다 뒤, 영역 규칙보다 앞)
+   ========================================================= */
+
+/* Swiper 기본 화살표 svg 채움 초기화 (Swiper CSS가 fill: currentColor를 넣어요) */
+.swiper-button-prev svg,
+.swiper-button-next svg {
+  fill: none;
+}
+
+/* ---------------------------------------------------------
+   1. 작은 원형 화살표 버튼 (원본 .btn_pg_icon_full_xs)
+   쓰는 곳: AI(크기 40으로 덮어씀) · 여행 코스 · 색다른 주제 · 축제 · 이벤트
+   --------------------------------------------------------- */
+.btn-pg-icon-full-xs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #949499;
+  border-radius: var(--radius-full);
+  background-color: var(--color-white);
+}
+
+/* 화살표 아이콘 (원본 .icon_pg_chevron_xs): 16 상자 안에 svg 14, 회전은 svg에 */
+.icon-pg-chevron-xs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+.icon-pg-chevron-xs svg {
+  width: 14px;
+  height: 14px;
+}
+.icon-pg-chevron-xs svg path {
+  stroke: #3d3d43;
+  stroke-width: var(--stroke-slide-nav);
+}
+.icon-pg-chevron-xs.lt svg {
+  transform: rotate(90deg);
+}
+.icon-pg-chevron-xs.rt svg {
+  transform: rotate(-90deg);
+}
+
+/* ---------------------------------------------------------
+   2. 숫자 + 진행 막대 (원본 .custom_pagination_progressbar)
+   쓰는 곳: 색다른 주제 · 축제 · 이벤트
+   --------------------------------------------------------- */
+.pagination-progress {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  height: 29px;
+  margin-top: 29px;
+}
+.pagination-fraction {
+  display: flex;
+  background-color: #333;
+  border-radius: var(--radius-full);
+  padding: 0 9px;
+  font-size: 15px;
+  font-weight: var(--fw-semibold); /* 원본 700 — 가변 글꼴이라 모양만 맞춤 (글꼴 정리 때) */
+  line-height: 29px;
+  letter-spacing: normal;
+  text-align: center;
+  color: #8e8e8e;
+}
+.pagination-fraction strong {
+  color: var(--color-white);
+  padding-right: 3px;
+}
+.pagination-fraction span {
+  color: #d6d6e2;
+  padding-left: 3px;
+}
+/* 진행 막대: Swiper가 넣는 absolute·너비 100%·높이 4px를 덮어써요 */
+.pagination-progress .swiper-pagination {
+  position: relative;
+  width: 120px;
+  height: 6px;
+  background-color: #eaeaea;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+.pagination-progress .swiper-pagination .swiper-pagination-progressbar-fill {
+  background-color: #474747;
+  border-radius: var(--radius-full);
+}
+
+/* ---------------------------------------------------------
+   3. 더보기 링크 (원본 .more_view)
+   쓰는 곳: 축제 · 이벤트 — 위치(absolute, right, top)는 영역에서
+   (헤더도 .icon-pg-chevron-md를 쓰니까 아이콘 규칙은 .more-view 안으로 한정)
+   --------------------------------------------------------- */
+.more-view {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: 18px;
+  font-weight: var(--fw-semibold); /* 원본 700 — 가변 글꼴이라 모양만 맞춤 (글꼴 정리 때) */
+  line-height: 24px;
+  letter-spacing: normal;
+  color: #717171;
+}
+.more-view .icon-pg-chevron-md {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+}
+.more-view .icon-pg-chevron-md svg {
+  width: 100%;
+  height: 100%;
+}
+.more-view .icon-pg-chevron-md svg path {
+  stroke: #71717c;
+  stroke-width: 2.3px;
+}
+.more-view .icon-pg-chevron-md.rt svg {
+  transform: rotate(-90deg);
+}

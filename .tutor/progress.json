@@ -666,7 +666,7 @@
           "criteria": [
             ".main-event: 최대 1304 가운데, relative, 위 바깥 72 · 테두리 1px #E9E9F4 · 위 안쪽 72",
             "h3: 좌우 바깥 12, 26px·800·130%·-0.02em·#29292C",
-            ".more-view: absolute 오른쪽 12 · 위 77, 축제 더보기와 같은 모양",
+            ".more-view: 위치만 (absolute 오른쪽 12 · 위 77) — 모양은 components.css",
             "영역 높이는 카드·페이지 표시까지 끝나야 603.8"
           ],
           "status": "doing",
@@ -1091,6 +1091,14 @@
           "feedback": []
         }
       ]
+    }
+  ],
+  "refactor": [
+    {
+      "date": "2026-12-07",
+      "by": "Claude (학생 요청)",
+      "what": "css/components.css 생성: .btn-pg-icon-full-xs, .icon-pg-chevron-xs, .pagination-progress/.pagination-fraction/진행 막대, .more-view. 영역 규칙은 위치만 남김. AI·여행 코스 테두리를 div→button으로 옮김(겉모습 같음), 여행 코스 svg 16→14(원본), 회전 span→svg(원본)",
+      "check": "기준값 94개 비교: 의도한 변화 외 차이 없음"
     }
   ]
 }
