@@ -677,7 +677,8 @@
           "answer_seen": true,
           "feedback": [
             "시도 1 (2026-12-07): 영역 1304·위 72·테두리·relative, h3 x 12·26px·800·색, 더보기 x 1221.3·y 78 원본과 같음. 남은 것: h3 줄 간격(--lh-title)·자간(--ls-base) 없음 → 높이 39 (원본 33.8), 자간 -0.32 (원본 -0.52). max-width 1304 숫자 그대로(한 곳만 써서 OK). 이벤트 Swiper JS 아직 없음",
-            "2026-12-07 정답 공개(학생 요청): h3 line-height var(--lh-title), letter-spacing var(--ls-base)"
+            "2026-12-07 정답 공개(학생 요청): h3 line-height var(--lh-title), letter-spacing var(--ls-base)",
+            "2026-12-07 커밋 6546693 확인: h3 line-height가 --lh-tight(1.2 → 31.2px)로 들어감. 원본은 --lh-title(1.3 → 33.8px) — 다음 시간 확인"
           ]
         }
       ]

@@ -987,7 +987,7 @@ button:focus-visible {
   margin: 0 var(--space-3);
   font-size: var(--fs-section);
   font-weight: var(--fw-extrabold);
-  line-height: var(--lh-tight);
+  line-height: var(--lh-title);
   letter-spacing: var(--ls-base);
 }
 /* 더보기 모양은 components.css — 여기는 위치만 */
