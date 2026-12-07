@@ -322,7 +322,7 @@ button:focus-visible {
   width: 100%;
   max-width: var(--layout-max);
   margin: 62px auto 0;
-  padding-bottom: 72px;
+  padding-bottom: var(--space-section);
 }
 .main-quick-nav h3 {
   font-size: var(--fs-section);
@@ -483,7 +483,7 @@ button:focus-visible {
   box-sizing: content-box;
   margin-top: 20px;
   padding-top: 17px;
-  border-top: 1px solid #e9e9f4;
+  border-top: 1px solid var(--color-gray-10);
   color: var(--color-gray-70);
   height: 144px;
   display: -webkit-box;
@@ -533,31 +533,27 @@ button:focus-visible {
   max-width: var(--layout-max);
   transform: translateX(-50%);
   z-index: 5;
+  --btn-size: 40px; /* AI 버튼만 40px — 버튼 부품(components.css)이 이 값을 읽어요 */
 }
 .sw-ai .page-btn .swiper-button-prev {
   position: absolute;
   left: 0;
   top: 0;
-  width: 40px;
-  height: 40px;
+  width: var(--btn-size);
+  height: var(--btn-size);
   transform: translate(-50%, -50%);
 }
 .sw-ai .page-btn .swiper-button-next {
   position: absolute;
   right: 0;
   top: 0;
-  width: 40px;
-  height: 40px;
+  width: var(--btn-size);
+  height: var(--btn-size);
   transform: translate(50%, -50%);
-}
-/* 버튼 모양·아이콘은 components.css (.btn-pg-icon-full-xs) — AI 버튼만 40px */
-.sw-ai .page-btn button {
-  width: 100%;
-  height: 100%;
 }
 
 .promo-banner {
-  margin: 72px 0 0;
+  margin: var(--space-section) 0 0;
 }
 .sw-promo-banner a {
   position: relative;
@@ -629,7 +625,7 @@ button:focus-visible {
   background-color: rgba(0, 0, 0, 0.5);
   font-size: 12px;
   font-weight: 700;
-  color: #d6d6e2;
+  color: var(--color-gray-30);
 }
 .sw-promo-banner .page-btn .swiper-pagination .swiper-pagination-current {
   color: var(--color-white);
@@ -674,7 +670,7 @@ button:focus-visible {
   width: 100%;
   max-width: var(--layout-max);
   margin: 0 auto;
-  padding: 72px 0 0;
+  padding: var(--space-section) 0 0;
 }
 .healing-travel h3 {
   font-size: var(--fs-section);
@@ -811,13 +807,13 @@ button:focus-visible {
   width: 16px;
   height: 8px;
   border-radius: 50px;
-  background-color: #3d3d43;
+  background-color: var(--color-gray-80);
 }
 
 .trend-travel {
   position: relative;
   text-align: center;
-  margin: 72px 0 0;
+  margin: var(--space-section) 0 0;
 }
 .trend-travel .bg {
   position: absolute;
@@ -886,7 +882,7 @@ button:focus-visible {
   font-size: var(--fs-lg);
   font-weight: var(--fw-semibold);
   letter-spacing: var(--ls-base);
-  color: #3d3d43;
+  color: var(--color-gray-80);
   max-height: 60px;
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -927,9 +923,9 @@ button:focus-visible {
   position: relative;
   width: 100%;
   max-width: var(--layout-max);
-  margin: 72px auto 0;
-  padding-top: 72px;
-  border-top: 1px solid #e9e9f4;
+  margin: var(--space-section) auto 0;
+  padding-top: var(--space-section);
+  border-top: 1px solid var(--color-gray-10);
 }
 .ongoing-event h3 {
   font-size: var(--fs-section);
@@ -951,42 +947,10 @@ button:focus-visible {
 .sw-ongoing-event {
   position: static;
 }
+/* 카드 모양은 components.css (.card) — 여기는 슬라이드 너비와 사진 높이만 */
 .sw-ongoing-event .swiper-slide {
   width: 302px;
-  text-align: left;
-}
-.sw-ongoing-event .swiper-slide a {
-  position: relative;
-  display: block;
-  width: 100%;
-}
-.sw-ongoing-event .swiper-slide a .event-img {
-  display: block;
-  width: 100%;
-  height: 426px;
-  border-radius: 6px;
-  overflow: hidden;
-}
-.sw-ongoing-event .swiper-slide a .event-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.sw-ongoing-event .swiper-slide a strong {
-  display: block;
-  margin: 13px 0 8px;
-  font-size: var(--fs-lg);
-  font-weight: var(--fw-semibold);
-  line-height: 1.4;
-  letter-spacing: var(--ls-base);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.sw-ongoing-event .swiper-slide a .date {
-  display: block;
-  line-height: 1;
-  color: #58585f;
+  --card-img-h: 426px;
 }
 
 .sw-ongoing-event .swiper-button-prev {
@@ -1021,23 +985,9 @@ button:focus-visible {
 
 .sw-main-event {
 }
+/* 카드는 components.css (.card) — 흰 상자 모양(.card-boxed)·이름표(.card-badge)도 components.css에서 채워요
+   여기는 사진 높이 변수만 (--card-img-h) */
 .sw-main-event .swiper-slide {
-}
-.sw-main-event .swiper-slide a {
-}
-.sw-main-event .swiper-slide a:hover {
-}
-.sw-main-event .swiper-slide a .event-img {
-}
-.sw-main-event .swiper-slide a .event-img img {
-}
-.sw-main-event .swiper-slide a .event-img em {
-}
-.sw-main-event .swiper-slide a .event-img em.is-winner {
-}
-.sw-main-event .swiper-slide a strong {
-}
-.sw-main-event .swiper-slide a .date {
 }
 
 .sw-main-event .swiper-button-prev {
@@ -1098,7 +1048,7 @@ button:focus-visible {
   justify-content: center;
   padding: 4px 8px;
   background-color: rgba(26, 26, 26, 0.12);
-  border: 1px solid #3d3d43;
+  border: 1px solid var(--color-gray-80);
   font-weight: 500;
   margin-bottom: 4px;
   border-radius: 999px;

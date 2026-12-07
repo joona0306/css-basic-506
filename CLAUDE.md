@@ -45,7 +45,7 @@
 | `clone-exercise.html`            | 클론코딩 HTML (구조는 대부분 작성됨)      |
 | `css/clone-exercise.css`         | 클론코딩 스타일 (현재 작업 중)            |
 | `css/tokens.css`                 | 디자인 토큰 (색·크기 등 CSS 변수)         |
-| `css/components.css`             | 여러 영역 공통 부품 (화살표 버튼·숫자/진행 막대·더보기) — 모양만, 위치는 style.css |
+| `css/components.css`             | 여러 영역 공통 부품 (원자·분자·유기체: 화살표 버튼·숫자/진행 막대·더보기·카드) — 모양만, 위치는 style.css, 크기는 변수(`--btn-size`, `--card-img-h`) |
 | `css/reset.css`, `css/style.css` | 초기화 / 수업 예제용 스타일               |
 | `README.md`                      | 학생의 수업 정리 노트 (교재 06~12장 순서) |
 | `docs/study-plan.md`             | 단계별 학습 계획과 체크리스트             |

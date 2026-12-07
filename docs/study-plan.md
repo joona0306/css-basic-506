@@ -144,6 +144,7 @@
 - [x] 축제·공연·행사 이전·다음 버튼·숫자·진행 막대 — position: static, 버튼 bottom 0 (정답 봄)
 - [x] 이벤트: 원본 측정 (`docs/reference/event.md`) + HTML 원본 구조(10장)·클래스 이름·style.css 빈 선택자 — 학생 요청으로 Claude 작성
 - [x] 리팩토링: `css/components.css` 만들기 — 화살표 버튼·아이콘, 숫자·진행 막대, 더보기를 부품으로 (학생 요청으로 Claude 작성, 2026-12-07) · 여행 코스 아이콘 svg 16 → 원본 14
+- [x] 리팩토링 P-1·P-2·P-4: 토큰(회색 단계·72px·6px), 버튼 크기 변수 `--btn-size`, 카드 부품 `.card` (`docs/refactor-plan.md`) — 학생 요청으로 Claude 작성
 - [ ] 이벤트 영역·제목·더보기 (1304 상자, 좌우 12)
 - [ ] `flex-wrap`과 `gap`으로 줄바꿈과 간격 맞추기
 - [x] AI 카드 이름표·제목 줄·동그란 사진 (아이콘 `flex: 0 0 16px`, 새 토큰 `--color-primary-50`)

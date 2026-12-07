@@ -45,7 +45,7 @@ div.main_event                        ← 영역 (최대 1304, 위 테두리, re
 └ a.more_view "더보기" > span.icon_pg_chevron_md.rt > svg   ← 이 영역은 Swiper **다음**에 있어요
 ```
 
-내 HTML 클래스: `main-event` · `sw-main-event` · `event-img` · `em.is-winner` · `date` · `more-view` · 버튼·숫자·막대는 축제 영역과 같은 이름
+내 HTML 클래스: `main-event` · `sw-main-event` · 카드는 **공통 부품** `a.card.card-boxed` > `span.card-img` > `img` + `em.card-badge`(당첨자 발표는 `.is-winner`) · `strong.card-title` · `span.card-date` · `more-view` · 버튼·숫자·막대는 축제 영역과 같은 부품 (2026-12-07 리팩토링, `css/components.css`)
 
 ## 측정값
 
@@ -119,5 +119,5 @@ div.main_event                        ← 영역 (최대 1304, 위 테두리, re
 | 그림자 공간 만들기 (넓힌 상자 + 안쪽 여백) | 영역 1304 + Swiper 좌우 12 | [padding](https://developer.mozilla.org/ko/docs/Web/CSS/padding) |
 | 모서리 하나만 둥글게 | 이름표 `0 3px 0 0`, 사진 `6px 6px 0 0` | [border-radius](https://developer.mozilla.org/ko/docs/Web/CSS/border-radius) |
 | absolute로 사진 위에 이름표 | 사진 칸 기준 왼쪽 아래 | [position](https://developer.mozilla.org/ko/docs/Web/CSS/position) |
-| 같은 요소에 클래스 하나 더 (변형) | `em.is-winner` 회색 배경 | [클래스 선택자](https://developer.mozilla.org/ko/docs/Web/CSS/Class_selectors) |
+| 같은 요소에 클래스 하나 더 (변형) | `.card-boxed` 흰 상자, `.card-badge.is-winner` 회색 이름표 | [클래스 선택자](https://developer.mozilla.org/ko/docs/Web/CSS/Class_selectors) |
 | `:hover` 그림자 | 카드 마우스 올림 | [:hover](https://developer.mozilla.org/ko/docs/Web/CSS/:hover) |
