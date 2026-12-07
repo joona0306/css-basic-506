@@ -1,0 +1,7 @@
+- generic [ref=f1e2]:
+  - heading "[대한민국 구석구석 서비스 지연 안내]" [level=1] [ref=f1e3]
+  - heading "사용량이 많아서 잠시 후 다시 시도해주시길 바랍니다." [level=2] [ref=f1e4]
+  - table [ref=f1e5]:
+    - rowgroup [ref=f1e6]:
+      - row [ref=f1e7]:
+        - cell [ref=f1e8]

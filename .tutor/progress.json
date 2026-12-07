@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-14"
+    "mission": "S-17"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -584,12 +584,62 @@
             ".more-view: absolute 오른쪽 0 · 위 77, flex 세로 가운데 gap 4, 18px·700·줄 간격 24·#717171",
             "더보기 아이콘: 20×20, 선 #71717C 2.3px, svg -90deg"
           ],
-          "status": "doing",
+          "status": "done",
           "optional": true,
           "hints": 0,
-          "attempts": 0,
+          "attempts": 2,
           "answer_seen": false,
-          "feedback": []
+          "feedback": [
+            "시도 1 (2026-12-07): 영역 여백·테두리·제목 크기/굵기/줄 간격·더보기 위치·아이콘 크기 통과. 보완: h3 letter-spacing에 --lh-base(1.5, 단위 없음 → 무효) → body에서 -0.32px 물려받음 (원본 -0.52 = --ls-base), 더보기 자간 normal, 아이콘 선 #71717C (currentColor는 #717171). 굵기 600은 글꼴 정리 때",
+            "시도 2 (2026-12-07): 통과. 제목 자간 -0.52px, 더보기 자간 normal·너비 70.7, 아이콘 선 #71717C 원본과 같음. 남은 것: 글자색까지 #71717C로 바뀜 (원본 글자 #717171 · 선 #71717C) — 색 두 줄 맞바꾸기"
+          ],
+          "done_at": "2026-12-07"
+        },
+        {
+          "id": "S-15",
+          "title": "축제·공연·행사 카드 (사진·제목·날짜)",
+          "area": "축제·공연·행사",
+          "criteria": [
+            ".swiper-slide 너비 302 (CSS) — 높이는 내용으로 491",
+            "a: block, relative",
+            ".event-img: block, 높이 426, 모서리 6, overflow hidden; img 100%·cover",
+            "strong: block, 위 13 · 아래 8, 20px·600·140%·-0.02em·#29292C, 한 줄 말줄임",
+            ".date: block, 16px·400·줄 간격 1·-0.02em·#58585F",
+            "JS: centeredSlides 없음 (원본) → 첫 카드 x 0, 두 번째 x 326"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 1,
+          "answer_seen": true,
+          "feedback": [
+            "2026-12-07 카드 위치 정답 공개(학생 요청): centeredSlides 지우기 → 첫 카드 x 489 → 0. a 너비 100% 필요 (298.2·301로 줄어든 카드 있음)",
+            "2026-12-07 정렬·말줄임 정답 공개(학생 요청): swiper.css 데모 .swiper-slide text-align center 상속 → 슬라이드에 text-align left, strong은 nowrap+overflow+ellipsis",
+            "시도 1 (2026-12-07): 통과. 카드 x 0·326·652·978, a 302×491, 사진 302×426 모서리 6, 제목 20px·600·28px·-0.4px·왼쪽·한 줄 말줄임, 날짜 16px·#58585F 원본과 같음"
+          ],
+          "done_at": "2026-12-07"
+        },
+        {
+          "id": "S-16",
+          "title": "축제·공연·행사 이전·다음 버튼·숫자·진행 막대",
+          "area": "축제·공연·행사",
+          "criteria": [
+            ".sw-ongoing-event: position static (Swiper relative 덮어쓰기) → 버튼 기준이 .ongoing-event",
+            "이전: absolute 오른쪽 44 · 아래 0, 다음: 오른쪽 0 · 아래 0, top·left auto, margin 0, 32×32 (Swiper 값 덮어쓰기)",
+            "버튼·아이콘·숫자·막대 모양은 색다른 주제와 같음 (선택자 묶기 가능)",
+            ".pagination-progress: 위 바깥 29, 높이 29 → 영역 높이 687.8"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 2,
+          "answer_seen": true,
+          "feedback": [
+            "시도 1 (2026-12-07): static·영역 높이 687.8·버튼 x·모양·아이콘·숫자·막대 줄 y 통과, S-14 더보기 색 보완 완료. 보완: 버튼 bottom 4(색다른 주제 값 복사) → 원본 0 (y 651.8 vs 655.8), 숫자 칸 자간 --ls-base → normal (폭 53.1 vs 54.3, 막대 x 65.1 vs 66.3)",
+            "2026-12-07 정답 공개(학생 요청): 버튼 bottom 0, 숫자 칸 letter-spacing normal",
+            "시도 2 (2026-12-07): 통과. 버튼 y 655.8, 숫자 칸 54.3, 막대 x 66.3, 영역 687.8 — 원본과 숫자·확대 화면 모두 같음. 축제·공연·행사 영역 완성"
+          ],
+          "done_at": "2026-12-07"
         }
       ]
     },
