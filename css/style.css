@@ -1249,6 +1249,75 @@ button:focus-visible {
   background-color: #474747;
   border-radius: var(--radius-full);
 }
+
+/* 이벤트 영역 (docs/reference/event.md) — 선택자만 미리 적어 둠 */
+.main-event {
+}
+.main-event h3 {
+}
+.main-event .more-view {
+}
+.main-event .more-view span {
+}
+.main-event .more-view span svg {
+}
+.main-event .more-view span svg path {
+}
+.main-event .more-view span.rt {
+}
+
+.sw-main-event {
+}
+.sw-main-event .swiper-slide {
+}
+.sw-main-event .swiper-slide a {
+}
+.sw-main-event .swiper-slide a:hover {
+}
+.sw-main-event .swiper-slide a .event-img {
+}
+.sw-main-event .swiper-slide a .event-img img {
+}
+.sw-main-event .swiper-slide a .event-img em {
+}
+.sw-main-event .swiper-slide a .event-img em.is-winner {
+}
+.sw-main-event .swiper-slide a strong {
+}
+.sw-main-event .swiper-slide a .date {
+}
+
+.sw-main-event .swiper-button-prev {
+}
+.sw-main-event .swiper-button-next {
+}
+.sw-main-event button {
+}
+.sw-main-event button span {
+}
+.sw-main-event button span svg {
+}
+.sw-main-event button span svg path {
+}
+.sw-main-event button span.lt {
+}
+.sw-main-event button span.rt {
+}
+.sw-main-event .pagination-progress {
+}
+.sw-main-event .pagination-progress .pagination-fraction {
+}
+.sw-main-event .pagination-progress .pagination-fraction strong {
+}
+.sw-main-event .pagination-progress .pagination-fraction span {
+}
+.sw-main-event .pagination-progress .swiper-pagination {
+}
+.sw-main-event
+  .pagination-progress
+  .swiper-pagination
+  .swiper-pagination-progressbar-fill {
+}
 /* main styling end */
 
 /* footer styling start */

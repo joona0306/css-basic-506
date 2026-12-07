@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-17"
+    "mission": "S-18"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -640,6 +640,41 @@
             "시도 2 (2026-12-07): 통과. 버튼 y 655.8, 숫자 칸 54.3, 막대 x 66.3, 영역 687.8 — 원본과 숫자·확대 화면 모두 같음. 축제·공연·행사 영역 완성"
           ],
           "done_at": "2026-12-07"
+        },
+        {
+          "id": "S-17",
+          "title": "이벤트 클래스 이름 + 빈 선택자",
+          "area": "이벤트",
+          "criteria": [
+            "학생 요청으로 Claude 작성: main-event, sw-main-event, event-img, em.is-winner, date, more-view, 버튼·숫자·막대는 축제와 같은 이름",
+            "style.css에 빈 선택자 미리 작성"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": true,
+          "done_at": "2026-12-07",
+          "feedback": [
+            "학생 요청으로 Claude 작성"
+          ]
+        },
+        {
+          "id": "S-18",
+          "title": "이벤트 영역·제목·더보기",
+          "area": "이벤트",
+          "criteria": [
+            ".main-event: 최대 1304 가운데, relative, 위 바깥 72 · 테두리 1px #E9E9F4 · 위 안쪽 72",
+            "h3: 좌우 바깥 12, 26px·800·130%·-0.02em·#29292C",
+            ".more-view: absolute 오른쪽 12 · 위 77, 축제 더보기와 같은 모양",
+            "영역 높이는 카드·페이지 표시까지 끝나야 603.8"
+          ],
+          "status": "doing",
+          "optional": true,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": false,
+          "feedback": []
         }
       ]
     },
