@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-20"
+    "mission": "S-22"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -713,12 +713,37 @@
             ".card-boxed .card-title/.card-date: 좌우 안쪽 20",
             ".card-badge: absolute 왼쪽 0 아래 0, inline-flex, 높이 24, 좌우 6, 모서리 0 3px 0 0, 14px·700·24px, #fff, 배경 --color-blue-400; .is-winner 배경 --color-gray-70"
           ],
-          "status": "doing",
+          "status": "done",
           "optional": true,
           "hints": 0,
-          "attempts": 0,
+          "attempts": 3,
+          "answer_seen": true,
+          "feedback": [
+            "시도 1 (2026-12-08): 영역 603.8, 카드 302×407 흰 배경·모서리·그림자, 이름표 y 416.8·색, 글 좌우 20 원본과 같음(확대 화면도 같음). 보완: 이름표 자간 normal (폭 47.3 vs 48.3, 당첨자 74.6 vs 76.5). 구조: style.css에 긴 영역 선택자로 씀 → components.css 빈 선택자(.card-boxed, .card-badge)로 옮기기 권장, 토큰(--color-blue-400, --color-gray-70) 사용",
+            "시도 2 (2026-12-08): 이벤트는 원본과 같아짐(이름표 48.3·76.5, 토큰 사용). 그러나 .card-img/.card-title/.card-date를 .card-boxed 없이 써서 축제 카드가 바뀜: 사진 아래 모서리 0(원래 6), 제목·날짜 왼쪽 20. 아직 style.css에 있음(components.css 빈 선택자 그대로)",
+            "2026-12-08 정답 공개(학생 요청): components.css 빈 선택자에 옮기고 .card-boxed 안으로 한정, style.css 규칙 삭제",
+            "시도 3 (2026-12-08): 통과. components.css .card-boxed/.card-badge로 옮김. 축제 카드 원래대로(사진 모서리 6, 제목·날짜 x 0), 이벤트 원본과 같음(이름표 48.3·76.5, 제목 y 453.8 pl 20)"
+          ],
+          "done_at": "2026-12-08"
+        },
+        {
+          "id": "S-21",
+          "title": "이벤트 이전·다음 버튼 위치",
+          "area": "이벤트",
+          "criteria": [
+            ".sw-main-event .swiper-button-prev: absolute, right 56, bottom 0, left·top auto, margin 0, 32×32 → x 1216 y 571.8",
+            ".swiper-button-next: right 12, bottom 0 → x 1260",
+            "숫자·막대는 부품으로 이미 원본과 같음 (x 12 y 574.8)"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 2,
           "answer_seen": false,
-          "feedback": []
+          "feedback": [
+            "시도 1: left·top auto 빠져 Swiper top 50%·left 4px가 이김 (이전 x 4, y 302.4). 시도 2 (2026-12-08): 통과. 버튼 1216·1260 y 571.8, svg 14, 숫자·막대, 영역 603.8 — 숫자·확대 화면 모두 원본과 같음. 이벤트 영역 완성"
+          ],
+          "done_at": "2026-12-08"
         }
       ]
     },
