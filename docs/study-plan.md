@@ -145,7 +145,9 @@
 - [x] 이벤트: 원본 측정 (`docs/reference/event.md`) + HTML 원본 구조(10장)·클래스 이름·style.css 빈 선택자 — 학생 요청으로 Claude 작성
 - [x] 리팩토링: `css/components.css` 만들기 — 화살표 버튼·아이콘, 숫자·진행 막대, 더보기를 부품으로 (학생 요청으로 Claude 작성, 2026-12-07) · 여행 코스 아이콘 svg 16 → 원본 14
 - [x] 리팩토링 P-1·P-2·P-4: 토큰(회색 단계·72px·6px), 버튼 크기 변수 `--btn-size`, 카드 부품 `.card` (`docs/refactor-plan.md`) — 학생 요청으로 Claude 작성
-- [ ] 이벤트 영역·제목·더보기 (1304 상자, 좌우 12)
+- [x] 이벤트 영역·제목·더보기 (1304 상자, 좌우 12) — 제목 줄 간격·자간 (정답 봄)
+- [x] 이벤트 Swiper 연결(slidesPerView 4) + 슬라이드 상자(static, 안쪽 32·12) + 사진 높이 변수 --card-img-h
+- [ ] 이벤트 흰 상자 카드 + 이름표 (.card-boxed, .card-badge)
 - [ ] `flex-wrap`과 `gap`으로 줄바꿈과 간격 맞추기
 - [x] AI 카드 이름표·제목 줄·동그란 사진 (아이콘 `flex: 0 0 16px`, 새 토큰 `--color-primary-50`)
 - [x] 제목이 길면 말줄임표(…)로 자르기 (AI 카드 제목 2줄 `-webkit-line-clamp`)

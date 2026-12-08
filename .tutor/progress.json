@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-18"
+    "mission": "S-20"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -670,16 +670,55 @@
             "영역 높이는 카드·페이지 표시까지 끝나야 603.8",
             "리팩토링 후: 이벤트 카드는 components.css .card-boxed/.card-badge 빈 선택자를 채우고, 사진 높이는 .sw-main-event .swiper-slide { --card-img-h: 302px }"
           ],
-          "status": "doing",
+          "status": "done",
           "optional": true,
           "hints": 0,
-          "attempts": 1,
+          "attempts": 2,
           "answer_seen": true,
           "feedback": [
             "시도 1 (2026-12-07): 영역 1304·위 72·테두리·relative, h3 x 12·26px·800·색, 더보기 x 1221.3·y 78 원본과 같음. 남은 것: h3 줄 간격(--lh-title)·자간(--ls-base) 없음 → 높이 39 (원본 33.8), 자간 -0.32 (원본 -0.52). max-width 1304 숫자 그대로(한 곳만 써서 OK). 이벤트 Swiper JS 아직 없음",
             "2026-12-07 정답 공개(학생 요청): h3 line-height var(--lh-title), letter-spacing var(--ls-base)",
-            "2026-12-07 커밋 6546693 확인: h3 line-height가 --lh-tight(1.2 → 31.2px)로 들어감. 원본은 --lh-title(1.3 → 33.8px) — 다음 시간 확인"
-          ]
+            "2026-12-07 커밋 6546693 확인: h3 line-height가 --lh-tight(1.2 → 31.2px)로 들어감. 원본은 --lh-title(1.3 → 33.8px) — 다음 시간 확인",
+            "2026-12-08 코드 확인: h3 line-height --lh-title로 고침 (라이브 서버 꺼져 있어 화면 측정은 다음 확인 때)",
+            "시도 2 (2026-12-08): 통과. 제목 높이 33.8 원본과 같음"
+          ],
+          "done_at": "2026-12-08"
+        },
+        {
+          "id": "S-19",
+          "title": "이벤트 Swiper 연결 + 슬라이드 상자 + 사진 높이",
+          "area": "이벤트",
+          "criteria": [
+            "js/swMainEvent.js: slidesPerView 4, spaceBetween 24, loop true, pagination progressbar, navigation (학생 JS)",
+            ".sw-main-event: position static, 안쪽 여백 위 32 · 좌우 12 → 카드 x 12·338·664·990, y 138.8",
+            ".sw-main-event .swiper-slide { --card-img-h: 302px }"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 1,
+          "answer_seen": false,
+          "feedback": [
+            "시도 1 (2026-12-08): 통과. Swiper 연결, static, 카드 x 12·338·664·990 y 138.8, 사진 302 원본과 같음. 슬라이드 높이 367(원본 407)은 다음 미션 카드 상자 높이"
+          ],
+          "done_at": "2026-12-08"
+        },
+        {
+          "id": "S-20",
+          "title": "이벤트 흰 상자 카드 + 이름표",
+          "area": "이벤트",
+          "criteria": [
+            ".card-boxed: 높이 407, 배경 #fff, 모서리 6, filter drop-shadow(0 0 5px rgba(26,26,26,.08)), hover .2",
+            ".card-boxed .card-img: 모서리 위만 6 (원본은 img에 6 6 0 0)",
+            ".card-boxed .card-title/.card-date: 좌우 안쪽 20",
+            ".card-badge: absolute 왼쪽 0 아래 0, inline-flex, 높이 24, 좌우 6, 모서리 0 3px 0 0, 14px·700·24px, #fff, 배경 --color-blue-400; .is-winner 배경 --color-gray-70"
+          ],
+          "status": "doing",
+          "optional": true,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": false,
+          "feedback": []
         }
       ]
     },
