@@ -149,7 +149,10 @@
 - [x] 이벤트 Swiper 연결(slidesPerView 4) + 슬라이드 상자(static, 안쪽 32·12) + 사진 높이 변수 --card-img-h
 - [x] 이벤트 흰 상자 카드 + 이름표 (.card-boxed, .card-badge) — 변형은 .card-boxed 안으로 한정 (정답 봄)
 - [x] 이벤트 이전·다음 버튼 위치 — Swiper left·top auto 덮어쓰기 (이벤트 영역 완성)
-- [ ] 홍보 배너 2: 원본 측정 + HTML 원본 구조로 작성 — Claude 작성
+- [x] 홍보 배너 2: 원본 측정 + HTML 원본 구조(7장)·클래스 이름·빈 선택자 — 학생 요청으로 Claude 작성
+- [x] 홍보 배너 2 영역·배너 상자·그림·글 — flex 자식 너비 100%, text-align 덮어쓰기 (정답 봄) · Swiper JS 연결
+- [x] 홍보 배너 2 점 + 정지/재생 버튼 — 명시도로 재생 아이콘 숨기기, inline-flex로 svg 틈 없애기, 토큰 --color-gray-05 (정답 봄, 홍보 배너 2 완성)
+- [ ] 여행 소식: 원본 측정 + HTML 원본 구조로 작성 — Claude 작성
 - [ ] `flex-wrap`과 `gap`으로 줄바꿈과 간격 맞추기
 - [x] AI 카드 이름표·제목 줄·동그란 사진 (아이콘 `flex: 0 0 16px`, 새 토큰 `--color-primary-50`)
 - [x] 제목이 길면 말줄임표(…)로 자르기 (AI 카드 제목 2줄 `-webkit-line-clamp`)

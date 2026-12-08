@@ -131,3 +131,85 @@ div.promo_banner_full                 ← 영역 전체
 | position 복습 (absolute 왼쪽·오른쪽 끝) | 그림 칸 | [position](https://developer.mozilla.org/ko/docs/Web/CSS/position) |
 | flex 가운데 정렬 | 링크 상자 | [justify-content](https://developer.mozilla.org/ko/docs/Web/CSS/justify-content) |
 | `object-fit: cover` | 그림 | [object-fit](https://developer.mozilla.org/ko/docs/Web/CSS/object-fit) |
+
+---
+
+# 홍보 배너 2 영역 참고 자료 (2026-12-08 원본 사이트 기준)
+
+> 측정한 화면 너비: 1920px · 측정 방법: Chrome Computed + 원본 `main.css` 작성값
+> 위치(x, y)는 영역 `.promo_banner` 왼쪽 위 기준이에요. 출처: **🟢 화면 측정** · **🟡 원본 CSS 작성값**
+
+## 생김새
+
+```
+            ┌──────────────────── 1280 상자, 모서리 6 (배경색은 배너마다 다름) ────────────────────┐
+  높이 160  │      제목 (24px, 800, 왼쪽)                         [그림 314 × 160]               │
+            │ ←200→ 설명 (18px)                                                 ←200→            │
+            └──────────────────────────────────────────────────────────────────────────────────┘
+                                    ↓ 24
+                              ●●▬●●●●  (❚❚)          ← 가운데: 점 + 정지 버튼
+```
+
+- 배너 1(화면 전체 폭)과 달리 **1280 상자 안**에 있고 **모서리가 둥글어요**. 페이지 표시도 숫자가 아니라 **점**이에요.
+
+## 원본 구조 (원본 클래스 이름 그대로)
+
+```
+div.promo_banner                      ← 영역 (최대 1280, 가운데)
+└ div.swiper
+  ├ div.swiper-wrapper
+  │ └ div.swiper-slide (×7)          ← 너비 1280 (Swiper)
+  │   └ a.full                        ← style="background:#색" (데이터)
+  │     ├ span.img > img              ← 오른쪽 그림 314 × 160
+  │     └ div.cont
+  │       ├ strong.tit                ← 제목 (style="color:#색")
+  │       └ p                         ← 설명 (style="color:#색")
+  └ div.page_btn                      ← 가운데
+    ├ div.swiper-pagination           ← 점 (Swiper bullets가 만듦)
+    └ div.rolling > button.icon_pg_play > span.stop / span.play > span > svg
+```
+
+내 HTML 클래스 (2026-12-08, 학생 요청으로 Claude 작성): `promo-banner-box` · `sw-promo-banner-box` · `a`(style로 배경색) · `banner-img`(배너 1과 같은 이름) · `cont` · `page-btn` · `rolling` · `icon-pg-play` > `stop` / `play` (배너 1과 같은 구조)
+
+## 측정값
+
+| 요소 | 속성 | 값 | 출처 |
+| --- | --- | --- | --- |
+| 영역 `.promo_banner` | 크기 · 위치 | 최대 너비 1280px(`128rem`), 가운데, 위 바깥 72px (이벤트 아래 72) | 🟡🟢 |
+|  | 높이 | 213px (내용으로 정해짐: 160 + 24 + 29) | 🟢 |
+| 슬라이드 | 너비 · 높이 | 1280 (Swiper `slidesPerView: 1`) · 160 | 🟢 |
+| 배너 `a.full` | 크기 · 모양 | flex, 높이 160px(`16rem`), relative, 모서리 6px(`.6rem`), 넘침 숨김(Swiper 슬라이드) | 🟡🟢 |
+|  | 색 | 배경 · 글자색은 배너마다 데이터 (아래 표) | 🟢 |
+| 그림 칸 `.img` | 위치 · 크기 | absolute, **오른쪽 200px**(`20rem`) · 위 0, 314 × 160 (`31.4rem` × `16rem`) | 🟡🟢 |
+| 그림 `img` | 크기 | 너비 100%, 높이 160 (`object-fit: cover`) | 🟡🟢 |
+| 글 묶음 `.cont` | 위치 | absolute, **왼쪽 200px · 오른쪽 604px**(`60.4rem`) → 너비 476, 위 50% + `translateY(-50%)` (세로 가운데) | 🟡🟢 |
+| 제목 `.tit` | 글자 | block, 24px · 800 · 줄 간격 28.8px(`120%`) · 자간 -0.48px(`-0.02em`) | 🟡🟢 |
+| 설명 `p` | 글자 · 여백 | 위 바깥 9px(`.9rem`), 18px · 400 · 줄 간격 23.4px(`130%`) · 자간 -0.36px(`-0.02em`) | 🟡🟢 |
+| `.page_btn` | 배치 | flex, 가로·세로 가운데, gap 16px(`1.6rem`), 위 바깥 24px(`2.4rem`), 아래 안쪽 1px → 높이 29 | 🟡🟢 |
+| `.swiper-pagination` | 배치 | static, 너비 auto, flex, 점 사이 8px | 🟡🟢 |
+| 점 | 모양 | 8 × 8, `#8E8E8E`, 원형, 투명도 1, 바깥 여백 0 | 🟢 |
+| 지금 점 (active) | 모양 | **16 × 8**, `#3D3D43`, 모서리 50px | 🟢 |
+| `.rolling` | 크기 | 높이 28px(`2.8rem`) | 🟡🟢 |
+| 정지 버튼 `.stop` | 모양 | flex 가운데, **28 × 28 흰 원**(배경 #fff, 모서리 100%), 테두리·그림자 없음 | 🟢 |
+| 아이콘 `span > span` | 크기 | 16 × 16 (`1.6rem`), svg 16 × 16 · 채움 `#3D3D43` | 🟡🟢 |
+| 재생 `.play` | 보이기 | 처음엔 `display: none` (정지 상태에서 보임) | 🟡🟢 |
+
+> 점 모양(8 × 8, 활성 16 × 8, `#8E8E8E` / `#3D3D43`)은 **여행 코스 점과 같아요** → 부품 후보.
+
+### 배너별 색 (2026-12-08 원본, 7장)
+
+| # | 배경 | 글자색 | 제목 |
+| --- | --- | --- | --- |
+| 1 | `#ED6628` | `#FFFFFF` | 대한민국 관광사진전 시선너머 |
+| 2 | `#B4F0F6` | `#3D3D3D` | 배지 모으고 선물 받자💝 |
+| 3 | `#784632` | `#FFFFFF` | 올해 최고의 K-관광마켓은 어디인가요? |
+| 4 | `#B3F2B3` | `#3D3D3D` | 대한민국 구석구석 Wallpaper |
+| 5 | `#8FDAFF` | `#3D3D3D` | 나를 위한 국내 여행지 추천! AI 콕콕 |
+| 6 | `#F1E2FF` | `#3D3D3D` | 여행을 PLAY 하다 |
+| 7 | `#1F70EA` | `#FFFFFF` | 디지털 관광주민증 |
+
+## 움직임 (JavaScript 단계에서 사용)
+
+- 원본 Swiper 옵션 (2026-12-08 측정, `swiper.params`): `slidesPerView: 1`, **`spaceBetween: 12`**, `loop: true`, `speed: 300`, **자동 재생 3초**(`delay: 3000`), `pagination type: "bullets"`
+- 정지 버튼을 누르면 자동 넘김이 멈추고, 영역에 `active`가 붙어 재생 아이콘이 보여요(우리는 `is-` 클래스로). 배너 1의 `js/swPromoBanner.js`와 같은 방식이에요.
+- 점 하나하나에 숨김 글자(`span.blind` "1번째 슬라이드 보기")가 있어요 → 원본은 점을 직접 그리는 함수를 써요(JS 단계).

@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-22"
+    "mission": "S-25"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -742,6 +742,69 @@
           "answer_seen": false,
           "feedback": [
             "시도 1: left·top auto 빠져 Swiper top 50%·left 4px가 이김 (이전 x 4, y 302.4). 시도 2 (2026-12-08): 통과. 버튼 1216·1260 y 571.8, svg 14, 숫자·막대, 영역 603.8 — 숫자·확대 화면 모두 원본과 같음. 이벤트 영역 완성"
+          ],
+          "done_at": "2026-12-08"
+        },
+        {
+          "id": "S-22",
+          "title": "홍보 배너 2 측정 + HTML + 클래스 + 빈 선택자",
+          "area": "홍보 배너 2",
+          "criteria": [
+            "학생 요청으로 Claude 작성: promo-banner-box, sw-promo-banner-box, banner-img, cont, page-btn, rolling, icon-pg-play"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": true,
+          "done_at": "2026-12-08",
+          "feedback": [
+            "학생 요청으로 Claude 작성"
+          ]
+        },
+        {
+          "id": "S-23",
+          "title": "홍보 배너 2 영역·배너 상자·그림·글",
+          "area": "홍보 배너 2",
+          "criteria": [
+            ".promo-banner-box: 최대 1280 가운데, 위 바깥 72 (--space-section)",
+            "a: flex, 높이 160, relative, 모서리 6 (--radius-md), 넘침 숨김",
+            ".banner-img: absolute 오른쪽 200 · 위 0, 314×160; img 100%·cover",
+            ".cont: absolute 왼쪽 200 · 오른쪽 604, top 50% + translateY(-50%)",
+            "strong: block 24px·800·120%·-0.02em; p: 위 9, 18px·400·130%·-0.02em",
+            "JS(학생): slidesPerView 1, spaceBetween 12, loop, autoplay 3000, bullets"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 2,
+          "answer_seen": true,
+          "feedback": [
+            "시도 1 (2026-12-08): 영역 1280·위 72, 모서리 6·넘침 숨김, 그림 314×160·right 200, cont left 200·right 604·세로 가운데, 제목·설명 글자 값(줄 간격 토큰 1.2·1.3 정확) 맞음. 문제: a 너비 0 — 슬라이드가 flex(swiper.css)라 a가 내용만큼 줄어드는데 안의 내용이 모두 absolute → 배너가 안 보임. width 100% (원본 a.full width 100%, display flex) 필요. Swiper JS 아직 없음",
+            "2026-12-08 정답 공개(학생 요청): a에 display flex + width 100%",
+            "시도 2 (2026-12-08): 통과. a 1280×160, 그림 x 766, 글 묶음 200·49.4·476, 제목·설명 위치, 왼쪽 정렬 원본과 같음 (스크린숏도 같음). Swiper JS(Claude 코드, 학생 요청) 연결: 점 7개, 자동 재생. 영역 높이 191(원본 213)은 다음 미션 page-btn"
+          ],
+          "done_at": "2026-12-08"
+        },
+        {
+          "id": "S-24",
+          "title": "홍보 배너 2 점 + 정지/재생 버튼",
+          "area": "홍보 배너 2",
+          "criteria": [
+            ".page-btn: flex 가운데, gap 16, 위 바깥 24, 아래 안쪽 1 → 영역 213",
+            ".swiper-pagination: static, 너비 auto, flex gap 8",
+            "점 8×8 #8E8E8E 원형 opacity 1 margin 0; 활성 16×8 #3D3D43 모서리 50",
+            ".rolling 높이 28; .stop 28×28 흰 원 flex 가운데; 아이콘 16×16; .play 처음 숨김"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 2,
+          "answer_seen": true,
+          "feedback": [
+            "시도 1 (2026-12-08): 영역 213, 점 줄·점·활성 점·정지 원 28 위치 원본과 같음. 보완: .play가 flex로 보임 (> span 규칙 명시도 0,4,1이 .play 0,4,0을 이김), svg y 191(원본 190, 인라인 svg 아래 틈), hover 색 gray-10(#E9E9F4) → 원본 #F3F3FA(--global-gray-05, 2026-12-08 hover 측정)",
+            "2026-12-08 정답 공개(학생 요청): .play 선택자 > span.play로 강화, 안쪽 span inline-flex, --color-gray-05 토큰 + hover",
+            "시도 2 (2026-12-08): 통과. 영역 213, 정지 원 28, svg y 190, 재생 숨김, hover #F3F3FA (원본 hover 측정과 같음), 클릭 시 정지↔재생·aria-label 전환 확인. 홍보 배너 2 완성"
           ],
           "done_at": "2026-12-08"
         }
