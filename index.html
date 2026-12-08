@@ -2421,37 +2421,91 @@
           </div>
         </section>
 
-        <!-- 여행 소식 영역 -->
-        <section>
+        <!-- 여행 소식 영역 (2026-12-08 원본 구조 기준, docs/reference/news.md 참고)
+             - 슬라이드가 아니라 목록(ul) 3칸 -->
+        <section class="travel-news">
           <h3>여행소식</h3>
-          <ul>
+          <ul class="news-list">
+            <!-- 소식 1 (원본 1) — 이름표 배경색은 원본 데이터(style 속성) -->
             <li>
               <a href="#">
-                <em>한국관광공사</em>
-                <strong>
-                  한국관광공사, ‘지역관광 부스터’로 인구감소지역에 활력을 더한다
-                </strong>
-                <span>2026. 10. 15.</span>
+                <em class="news-label" style="background-color: #d0e0f5"
+                  >공지사항</em
+                >
+                <strong
+                  >개인위치정보 처리방침, 위치기반서비스 이용약관 변경
+                  안내</strong
+                >
+                <span class="news-date">2026. 12. 7.</span>
               </a>
-              <span>핀</span>
+              <!-- 핀: 위에 고정된 소식 표시 (원본 .icon_pin_md) -->
+              <span class="icon-pin-md" aria-label="핀">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2.00009 21.9606L7.97581 15.9849M7.97581 15.9849L12.1229 20.0386C12.2611 20.1766 12.431 20.2787 12.6178 20.3358C12.8045 20.393 13.0024 20.4035 13.1942 20.3665C13.3859 20.3294 13.5657 20.246 13.7177 20.1234C13.8697 20.0008 13.9894 19.8429 14.0663 19.6633L16.5278 12.8807C16.5896 12.7364 16.6792 12.6056 16.7916 12.4959C16.904 12.3861 17.0369 12.2997 17.1827 12.2413L21.2491 11.2029C21.4326 11.1294 21.595 11.0116 21.7218 10.8599C21.8486 10.7083 21.9358 10.5275 21.9756 10.3339C22.0154 10.1403 22.0066 9.93979 21.9498 9.75043C21.8931 9.56106 21.7903 9.38871 21.6506 9.24883L14.2985 2.34945C14.1587 2.20977 13.9863 2.10697 13.7969 2.05025C13.6076 1.99353 13.4071 1.98467 13.2135 2.02446C13.0198 2.06426 12.8391 2.15146 12.6874 2.27826C12.5358 2.40506 12.4179 2.5675 12.3445 2.75102L11.0799 6.82755C11.0216 6.97338 10.9351 7.10628 10.8254 7.21866C10.7156 7.33104 10.5849 7.42069 10.4405 7.48249L3.88406 9.93384C3.70452 10.0107 3.54656 10.1304 3.42398 10.2824C3.3014 10.4344 3.21794 10.6142 3.18091 10.8059C3.14389 10.9977 3.15441 11.1956 3.21157 11.3823C3.26872 11.5691 3.37077 11.739 3.50878 11.8771L7.97581 15.9849Z"
+                    stroke="#333333"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
             </li>
+            <!-- 소식 2 (원본 2) — 이름표 배경색은 원본 데이터(style 속성) -->
             <li>
               <a href="#">
-                <em>문화체육관광부</em>
-                <strong>‘대한민국 반값 여행’은 가을에도 계속</strong>
-                <span>2026. 8. 27.</span>
+                <em class="news-label" style="background-color: #d0e0f5"
+                  >한국관광공사</em
+                >
+                <strong
+                  >대한민국 관광사진전 시선너머 BEYOND THE FRAME : YOUR NEXT
+                  KOREA</strong
+                >
+                <span class="news-date">2026. 12. 1.</span>
               </a>
-              <span>핀</span>
             </li>
+            <!-- 소식 3 (원본 3) — 이름표 배경색은 원본 데이터(style 속성) -->
             <li>
               <a href="#">
-                <em>국가유산청</em>
-                <strong>창경궁과 창덕궁의 밤을 잇는 ‘동궐동락’</strong>
-                <span>2026. 10. 22.</span>
+                <em class="news-label" style="background-color: #d0e0f5"
+                  >제주관광공사</em
+                >
+                <strong
+                  >겨울 제주, 바다가 크리스마스 축제장으로 변신한다</strong
+                >
+                <span class="news-date">2026. 12. 4.</span>
               </a>
             </li>
           </ul>
-          <a href="#">더보기</a>
+          <!-- 더보기: 축제·이벤트와 같은 부품 (.more-view, components.css) -->
+          <a href="#" class="more-view" aria-label="여행소식 더보기">
+            더보기
+            <span class="icon-pg-chevron-md rt">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M19 9L12 16L5 9"
+                  stroke="#3D3D43"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+          </a>
         </section>
       </main>
 

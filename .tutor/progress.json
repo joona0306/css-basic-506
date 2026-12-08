@@ -121,7 +121,7 @@
   "workspace": ".",
   "current": {
     "unit": 12.5,
-    "mission": "S-25"
+    "mission": "S-26"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -807,6 +807,40 @@
             "시도 2 (2026-12-08): 통과. 영역 213, 정지 원 28, svg y 190, 재생 숨김, hover #F3F3FA (원본 hover 측정과 같음), 클릭 시 정지↔재생·aria-label 전환 확인. 홍보 배너 2 완성"
           ],
           "done_at": "2026-12-08"
+        },
+        {
+          "id": "S-25",
+          "title": "여행 소식 측정 + HTML + 클래스 + 빈 선택자",
+          "area": "여행 소식",
+          "criteria": [
+            "학생 요청으로 Claude 작성: travel-news, news-list, news-label, news-date, icon-pin-md, more-view(부품)"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": true,
+          "done_at": "2026-12-08",
+          "feedback": [
+            "학생 요청으로 Claude 작성"
+          ]
+        },
+        {
+          "id": "S-26",
+          "title": "여행 소식 영역·제목·더보기·목록 배치",
+          "area": "여행 소식",
+          "criteria": [
+            ".travel-news: 최대 1280 가운데, relative, 위 안쪽 72, 위 바깥·선 없음",
+            "h3: 26px·800·--lh-title·--ls-base",
+            ".more-view: absolute 오른쪽 0 · 위 77",
+            ".news-list: flex gap 24, 위 안쪽 32; li flex 1, relative → 3칸 410.7"
+          ],
+          "status": "doing",
+          "optional": true,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": false,
+          "feedback": []
         }
       ]
     },

@@ -1138,6 +1138,35 @@ button:focus-visible {
 .sw-promo-banner-box .page-btn .rolling .icon-pg-play > span.play {
   display: none;
 }
+
+/* 여행 소식 (docs/reference/news.md) — 선택자만 미리 적어 둠 */
+.travel-news {
+}
+.travel-news h3 {
+}
+/* 더보기 모양은 components.css — 여기는 위치만 */
+.travel-news .more-view {
+}
+.travel-news .news-list {
+}
+.travel-news .news-list li {
+}
+.travel-news .news-list li a {
+}
+.travel-news .news-list li a:hover {
+}
+.travel-news .news-list li .news-label {
+}
+.travel-news .news-list li strong {
+}
+.travel-news .news-list li .news-date {
+}
+.travel-news .news-list li .icon-pin-md {
+}
+.travel-news .news-list li .icon-pin-md svg {
+}
+.travel-news .news-list li .icon-pin-md svg path {
+}
 /* main styling end */
 
 /* footer styling start */
