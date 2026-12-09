@@ -120,8 +120,10 @@
   },
   "workspace": ".",
   "current": {
-    "unit": 12.5,
-    "mission": "S-28"
+    "unit": "J0",
+    "mission": null,
+    "part": 2,
+    "note": "2026-12-09 1부 화면 완성, 2부 JavaScript는 새 세션에서 docs/js-start-prompt.md로 시작"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -865,6 +867,45 @@
             "시도 1 (2026-12-09): 통과. 영역 392.8, 세 칸 상자·이름표·제목·날짜 위치·글자, hover 모서리 20·#EEF2F7, transition .3s — 숫자·스크린숏 모두 원본과 같음. 작은 차이: 핀 선 굵기 1.4(svg 속성) vs 원본 1.2px(계산값). 여행 소식 완성 = 메인 영역 모두 완성"
           ],
           "done_at": "2026-12-09"
+        },
+        {
+          "id": "S-28",
+          "title": "푸터 측정 + HTML + CSS (학생 요청으로 Claude 완성)",
+          "area": "푸터",
+          "criteria": [
+            "원본과 같음: 높이 531, 여행 소식 아래 80, 관련 링크 4칸 320, 로고·주소·바로가기·SNS·약관·인증 마크·저작권 위치, 배경 #F0F0F0",
+            "연습용 배경색 제거(헤더 blueviolet, 푸터 violet)",
+            "레이어(.talk-layer, .related-layer)는 숨김만 — JS 단계에서 is-open"
+          ],
+          "status": "done",
+          "optional": true,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": true,
+          "done_at": "2026-12-09",
+          "feedback": [
+            "학생 요청(JS로 넘어가기 전 남은 부분 완성)으로 Claude 작성, 원본과 숫자·스크린숏 비교 일치"
+          ]
+        },
+        {
+          "id": "S-29",
+          "title": "전체 점검·보완 (학생 요청으로 Claude 작성)",
+          "area": "전체",
+          "criteria": [
+            "히어로 10장(원본 사진)·Swiper 옵션·버튼/숫자/정지 위치·그라데이션·글자 등장",
+            "빠른 메뉴 Swiper(사이 22.75)",
+            "AI 5장(원본 사진)+loop 복사본·Swiper 옵션·점·버튼 위치·말풍선 열린 모양",
+            "헤더 메뉴 위치·아이콘·메가 메뉴(아이콘 11개)·언어 선택 열린 모양·어두운 배경",
+            "푸터 레이어 열린 모양",
+            "사용자 정의 JS는 넣지 않음 → js-start-prompt의 JS 미션 후보"
+          ],
+          "status": "done",
+          "optional": true,
+          "answer_seen": true,
+          "done_at": "2026-12-09",
+          "feedback": [
+            "영역 11개 위치·높이 원본과 같음, Swiper 9개 연결, 깨진 그림 없음"
+          ]
         }
       ]
     },

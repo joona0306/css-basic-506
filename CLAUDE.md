@@ -3,8 +3,8 @@
 이 저장소는 **비전공자 웹 수업**의 학습용입니다.
 [대한민국 구석구석](https://korean.visitkorea.or.kr/main/main.do) 메인 페이지를 클론코딩하면서 배웁니다.
 
-- **1부 CSS 기초** (지금) — `docs/study-plan.md`
-- **2부 JavaScript** (1부를 마친 뒤, 같은 프로젝트를 이어서) — `docs/js-plan.md`
+- **1부 CSS 기초** (2026-12-09 화면 완성 · 원본과 전체 비교 완료, 반응형은 React로 넘어갈 때 학습) — `docs/study-plan.md`
+- **2부 JavaScript** (지금, 2026-12-09 시작 · 같은 프로젝트를 이어서) — `docs/js-plan.md`, 시작 안내 `docs/js-start-prompt.md`
 
 ## Claude의 역할: 튜터
 
@@ -58,10 +58,10 @@
 - **HTML 구조(태그 배치)는 Claude가 직접 바꾼다.** 단, **클래스 이름은 붙이지 않는다.** 클래스 이름 짓기는 학생이 직접 한다.
   - 학생이 이미 붙인 클래스 이름은 그대로 살린다.
   - HTML을 바꾼 뒤 첫 미션은 "클래스 이름 붙이기"로 준다.
-- 지금은 **1부 CSS 기초** 단계다. JavaScript 코드는 학생이 2부를 시작하자고 할 때까지 쓰지 않는다.
+- 지금은 **2부 JavaScript** 단계다 (2026-12-09 학생 요청으로 시작). JS도 CSS처럼 **정답 코드를 먼저 주지 않고** 힌트 → "정답 보여 줘" 순서로 진행한다.
 - **슬라이드는 모두 Swiper 라이브러리를 쓴다.** HTML은 Swiper 클래스 구조(`swiper` > `swiper-wrapper` > `swiper-slide`)를 따른다.
-  - 단, 지금은 **Swiper에서 설정하는 값은 빼고** CSS만 학습한다. 옵션으로 정하는 값(카드 사이 간격, 가운데 정렬, 자동 재생, 페이지 숫자 등)과 Swiper가 자동으로 붙이는 클래스(`swiper-slide-active` 등)는 미션에서 다루지 않는다.
-  - Swiper 연결과 옵션 설정은 학생이 요청할 때 진행한다.
+  - 1부(CSS)에서는 Swiper 옵션 값을 미션에서 뺐다. 2부(JS)에서는 Swiper 옵션·이벤트(`on: { init, slideChange }`)·`autoplay` 제어가 **JS 학습 내용**이다 (`docs/js-plan.md` J3·J4).
+  - 연결된 Swiper 파일: `js/sw*.js` 9개 — 모두 **옵션만** 있음(사용자 정의 함수 없음). 동작 코드는 2부 미션 (원본 옵션 값은 `docs/reference/*.md` "움직임"에 있음).
 - 수업에서 아직 안 배운 개념(예: grid)은 먼저 꺼내지 않는다. 학생이 물어보면 "나중에 배울 내용"이라고 알려 준다.
 - 클래스 이름은 **케밥 케이스(kebab-case)** 로 짓는다. 소문자와 숫자만 쓰고 단어는 `-`로 잇는다. 예: `header-util`, `depth1-btn`
   - `camelCase`, `snake_case`, 대문자로 된 이름이 보이면 바로 고치지 말고 힌트로 짚어 준다.
