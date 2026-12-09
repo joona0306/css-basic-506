@@ -153,7 +153,8 @@
 - [x] 홍보 배너 2 영역·배너 상자·그림·글 — flex 자식 너비 100%, text-align 덮어쓰기 (정답 봄) · Swiper JS 연결
 - [x] 홍보 배너 2 점 + 정지/재생 버튼 — 명시도로 재생 아이콘 숨기기, inline-flex로 svg 틈 없애기, 토큰 --color-gray-05 (정답 봄, 홍보 배너 2 완성)
 - [x] 여행 소식: 원본 측정 (`docs/reference/news.md`) + HTML 원본 구조(3칸)·클래스 이름·빈 선택자 — 학생 요청으로 Claude 작성
-- [ ] 여행 소식 영역·제목·더보기·목록 배치 (flex: 1)
+- [x] 여행 소식 영역·제목·더보기·목록 배치 (flex: 1) — 학생이 .section-title 부품을 직접 만듦
+- [x] 여행 소식 상자·이름표·제목·날짜·핀·마우스 올림 (transition, block 상자의 align-content) — 메인 영역 완성
 - [ ] `flex-wrap`과 `gap`으로 줄바꿈과 간격 맞추기
 - [x] AI 카드 이름표·제목 줄·동그란 사진 (아이콘 `flex: 0 0 16px`, 새 토큰 `--color-primary-50`)
 - [x] 제목이 길면 말줄임표(…)로 자르기 (AI 카드 제목 2줄 `-webkit-line-clamp`)

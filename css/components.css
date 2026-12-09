@@ -20,6 +20,15 @@
    쓰는 곳: AI · 여행 코스 · 색다른 주제 · 축제 · 이벤트
    크기 바꾸기: 부모 영역에서 --btn-size 변수만 바꿔요 (예: .sw-ai .page-btn { --btn-size: 40px; })
    --------------------------------------------------------- */
+.section-title {
+  font-size: var(--fs-section);
+  /* font-weight: var(--fw-extrabold); */
+  line-height: var(--lh-title);
+  letter-spacing: var(--ls-base);
+}
+.section-title strong {
+  font-weight: var(--fw-extrabold);
+}
 .btn-pg-icon-full-xs {
   display: flex;
   align-items: center;

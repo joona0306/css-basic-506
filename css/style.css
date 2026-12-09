@@ -1141,31 +1141,94 @@ button:focus-visible {
 
 /* 여행 소식 (docs/reference/news.md) — 선택자만 미리 적어 둠 */
 .travel-news {
+  position: relative;
+  width: 100%;
+  max-width: var(--layout-max);
+  padding-top: var(--space-section);
+  margin: 0 auto;
 }
 .travel-news h3 {
+  font-weight: var(--fw-extrabold);
 }
 /* 더보기 모양은 components.css — 여기는 위치만 */
 .travel-news .more-view {
+  position: absolute;
+  right: 0;
+  top: 77px;
 }
 .travel-news .news-list {
+  display: flex;
+  gap: 24px;
+  padding-top: var(--space-8);
 }
 .travel-news .news-list li {
+  position: relative;
+  flex: 1;
 }
 .travel-news .news-list li a {
+  display: block;
+  height: 255px;
+  padding: 48px 32px;
+  align-content: flex-end;
+  background-color: #f8f8f8;
+  overflow: hidden;
+  transition: all 0.3s ease;
 }
 .travel-news .news-list li a:hover {
+  border-radius: 20px;
+  background-color: #eef2f7;
 }
 .travel-news .news-list li .news-label {
+  position: absolute;
+  left: 32px;
+  top: 48px;
+  display: inline-flex;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 3px;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  line-height: 24px;
+  letter-spacing: normal;
 }
 .travel-news .news-list li strong {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  line-height: 30px;
+  letter-spacing: var(--ls-base);
+  height: 60px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .travel-news .news-list li .news-date {
+  display: block;
+  margin-top: 24px;
+  padding-top: 26px;
+  border-top: 1px solid #e0e0ea;
+  line-height: 1;
+  color: var(--color-gray-70);
 }
 .travel-news .news-list li .icon-pin-md {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .travel-news .news-list li .icon-pin-md svg {
+  width: 100%;
+  height: 100%;
 }
 .travel-news .news-list li .icon-pin-md svg path {
+  stroke: var(--color-gray-60);
+  stroke-width: 1.2px;
 }
 /* main styling end */
 
